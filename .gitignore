@@ -1,2 +1,8 @@
 # Virtual Environment
 VENV/
+
+# MISC Folder
+MISC/
+
+# Apple System Files
+.DS_Store
