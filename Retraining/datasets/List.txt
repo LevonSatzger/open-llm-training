@@ -1,0 +1,1 @@
+camel-ai/physics: (https://huggingface.co/datasets/camel-ai/physics)

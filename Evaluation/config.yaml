@@ -1,0 +1,23 @@
+# bash: lm_eval --config config.yaml
+model: hf
+model_args:
+  pretrained: mistralai/Mistral-7B-Instruct-v0.3
+  dtype: float16
+apply_chat_template: true # Different Format, improves performance on Mistral
+tasks:
+  - mmlu_high_school_physics
+
+num_fewshot: 0
+batch_size: 4
+device: cpu
+
+output_path: ./results
+log_samples: true
+
+wandb_args:
+  project: mistral-7b-instruct-eval
+  name: mistral-7b-instruct
+  tags:
+    - mistral
+    - instruct
+    - production

@@ -1,0 +1,28 @@
+Evaluation Performance: MCQ < OQ
+
+Multiple Choice Question:
+
+prompt = """<s>[INST] The following are multiple choice questions about high school physics.
+
+An object is placed 100 cm from a plane mirror. How far is the image from the object?
+
+A. 200 cm
+B. 100 cm
+C. 50 cm
+D. 300 cm
+
+Answer:[/INST]"""
+==========
+B. 100 cm
+
+The image formed by a plane mirror is the same distance behind the mirror as the object is in front of it. So, if the object is 100 cm away from the mirror, the image will also be 100 cm away from the mirror, on the other side.
+==========
+
+
+Open Question:
+
+prompt = "An object is placed 100 cm from a plane mirror. How far is the image from the object?"
+
+==========
+In a plane mirror, the image is always the same distance behind the mirror as the object is in front of it. Since the object is 100 cm away from the mirror, the image will also be 100 cm away from the mirror, but on the opposite side. So, the image is 200 cm (or 2 meters) from the object.
+==========

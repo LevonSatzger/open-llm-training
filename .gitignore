@@ -6,3 +6,10 @@ MISC/
 
 # Apple System Files
 .DS_Store
+
+# Evaluation Results Folder
+results/
+wandb/
+
+# Figures
+*.png

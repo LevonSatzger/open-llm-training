@@ -3,7 +3,10 @@ This repository is dedicated to developing Benchmarking and Data-Efficient Retra
 
 ## Package
 Python 3.11.9
-MLX-LM
+MLX-LM (https://github.com/ml-explore/mlx-lm/tree/main)
 
 ## LLM
-Mistral-7B-Instruct-v0.3-4bit
+Mistral-7B-Instruct-v0.3 (https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3)
+
+## Evaluation Harness
+lm_eval (https://github.com/EleutherAI/lm-evaluation-harness/tree/main)
